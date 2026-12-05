@@ -1,0 +1,67 @@
+{
+  "recipient": "虾米",
+  "sender": "冬日邮差",
+  "body": "沙发上，一只猫端端正正看镜头，另一只倒着看世界。看着它们，我忽然觉得，圣诞假期就该这么过。\n\n我把五个这样的瞬间藏进了树上的礼盒。愿你也能找到一小块暖和的地方，放心把手头的事搁一搁。\n\n圣诞快乐，记得给自己放个假。",
+  "gifts": [
+    {
+      "title": "沙发的两种用法",
+      "note": "",
+      "media": [
+        {
+          "path": "postcards/01-Velvet-duet.jpg",
+          "name": "深色猫端坐，浅色猫仰卧在红沙发上",
+          "presentation": "poster"
+        }
+      ]
+    },
+    {
+      "title": "值夜班的小同事",
+      "note": "",
+      "media": [
+        {
+          "path": "postcards/02-Desk-keeper.jpg",
+          "name": "台灯下，一只猫把前爪搭在书桌边缘",
+          "presentation": "poster"
+        }
+      ]
+    },
+    {
+      "title": "倒过来的笑",
+      "note": "",
+      "media": [
+        {
+          "path": "postcards/03-Little-uproar.jpg",
+          "name": "猫仰起脸露出小尖牙，爪子伸向镜头",
+          "presentation": "poster"
+        }
+      ]
+    },
+    {
+      "title": "最后一枚暖键",
+      "note": "",
+      "media": [
+        {
+          "path": "postcards/04-Keys-asleep.jpg",
+          "name": "猫在键盘上打盹，前爪伸过最后一排键",
+          "presentation": "poster"
+        }
+      ]
+    },
+    {
+      "title": "屏幕旁的银胡须",
+      "note": "",
+      "media": [
+        {
+          "path": "postcards/05-Silver-gaze.jpg",
+          "name": "灰猫倚在电脑旁，侧光照亮了胡须",
+          "presentation": "poster"
+        }
+      ]
+    },
+    {
+      "title": "写给拆完礼物的你",
+      "note": "愿明年的某个午后，你也能像那只把爪子搁在键盘上的猫一样，心安理得地睡个好觉。\n\n圣诞快乐。",
+      "media": []
+    }
+  ]
+}

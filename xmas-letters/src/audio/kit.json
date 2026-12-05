@@ -1,0 +1,57 @@
+{
+  "kit": 1,
+  "name": "xmas-letters-clockwork",
+  "sr": 48000,
+  "roles": {
+    "wax": {
+      "sound": "click/thock",
+      "takes": 1,
+      "seed": 37,
+      "align": "onset",
+      "level_db": -12
+    },
+    "paper": {
+      "sound": "swipe/paper",
+      "takes": 1,
+      "seed": 38,
+      "align": "onset",
+      "level_db": -12
+    },
+    "cloth": {
+      "sound": "swipe/cloth",
+      "takes": 1,
+      "seed": 39,
+      "align": "onset",
+      "level_db": -12
+    },
+    "wood": {
+      "sound": "tap/table",
+      "takes": 1,
+      "seed": 40,
+      "align": "onset",
+      "level_db": -12
+    },
+    "air": {
+      "sound": "whoosh_fast/sleeve",
+      "takes": 1,
+      "seed": 41,
+      "align": "onset",
+      "level_db": -12
+    },
+    "tine": {
+      "sound": "pluck/kalimba_ring",
+      "takes": 1,
+      "seed": 42,
+      "align": "onset",
+      "level_db": -12
+    },
+    "gear": {
+      "sound": "click/soft",
+      "takes": 1,
+      "seed": 43,
+      "align": "onset",
+      "level_db": -12
+    }
+  },
+  "off": {}
+}

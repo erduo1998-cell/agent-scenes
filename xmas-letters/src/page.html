@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><title>冬日圣诞来信 · 圣诞来信</title><style>/*__CSS__*/</style></head>
+<body data-view="cover" aria-busy="true">
+<article id="paper-edition"></article>
+<main id="stage" tabindex="0" aria-label="圣诞来信，轻点或按回车拆信和翻页">
+ <div id="fallback" aria-hidden="true"></div><div id="world"></div>
+ <section id="letter" class="letter" aria-label="信纸" data-label="page" hidden><div class="letter-heading">Christmas Post</div><h2 id="letter-to"></h2><p id="letter-body"></p><p class="signature" id="letter-from"></p></section>
+ <span id="page-status" class="sr" aria-live="polite"></span>
+</main>
+<button id="utility" title="邮局菜单" aria-label="邮局菜单" data-label="menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+<nav id="menu" aria-label="邮局菜单" data-label="menu" hidden><button id="edit" data-text="edit">写我的信</button><button id="gift-list" data-text="catalog" hidden>礼物目录</button><button id="sound" data-text="mute" aria-pressed="false">静音</button><button id="back" data-text="reread">重读这封信</button></nav>
+<dialog id="catalog"><button class="close" data-close aria-label="关闭" data-label="close">×</button><h2 data-text="openGift">拆一份礼物</h2><div id="gift-menu"></div></dialog>
+<dialog id="gift" aria-labelledby="gift-title"><button class="close" data-close aria-label="关闭" data-label="close">×</button><div class="gift-index" id="gift-number"></div><h2 id="gift-title"></h2><p id="gift-note"></p><div id="gift-content"></div></dialog>
+<dialog id="editor"><button class="close" data-close aria-label="关闭" data-label="close">×</button><h2 data-text="write">写一封自己的信</h2><div class="tabs"><button id="text-tab" data-text="textTab" aria-pressed="true">信件文字</button><button id="media-tab" data-text="mediaTab" aria-pressed="false">礼盒照片</button></div>
+ <form id="form"><div id="text-pane"><div class="pair"><label><span data-text="recipient">收信人</span><input id="recipient" required maxlength="90"></label><label><span data-text="sender">寄信人</span><input id="sender" required maxlength="90"></label></div><label><span data-text="language">界面语言</span><select id="language"><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option></select></label><label><span data-text="body">信的正文</span><textarea id="body-text" required rows="6" maxlength="16000"></textarea></label></div>
+ <div id="media-pane" hidden><label><span data-text="chooseGift">选择树上的礼盒</span><select id="slot"></select></label><label class="drop"><span data-text="choosePhoto">选择本盒照片</span><input id="upload" type="file" multiple accept="image/jpeg,image/png,image/webp,image/gif,image/avif"></label><div id="attached"></div></div>
+ <div class="form-end"><button type="submit" class="primary" id="save" data-text="save">保存并预览</button><button type="button" id="export" data-text="export" class="quiet">导出 HTML 贺信 ↓</button></div><output id="result" aria-live="polite"></output></form></dialog>
+<div id="notice" role="status"></div><script id="card-data" type="application/json">__CARD__</script><script id="app-code">/*__APP__*/</script></body></html>
+

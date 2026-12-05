@@ -1,0 +1,30 @@
+name: Build and check xmas-letters
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  check:
+    defaults:
+      run:
+        working-directory: xmas-letters
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: xmas-letters/package-lock.json
+      - run: npm ci
+      - run: python scripts/build.py
+      - run: python -m unittest discover -s tests
+      - run: git diff --exit-code -- docs/index.html docs/write.html docs/seaside.html assets

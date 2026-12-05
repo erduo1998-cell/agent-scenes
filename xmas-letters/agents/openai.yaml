@@ -1,0 +1,5 @@
+interface:
+  display_name: "冬日圣诞来信"
+  short_description: "把祝福、照片和视频藏进一封可离线打开的立体圣诞来信。"
+  default_prompt: "用 $xmas-letters 帮我制作自己的圣诞来信。请先问我写给谁、怎么署名、想说什么，以及要放哪些照片。"
+
