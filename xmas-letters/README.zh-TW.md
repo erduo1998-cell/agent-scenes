@@ -33,7 +33,7 @@ npx skills add erduo1998-cell/agent-scenes --skill xmas-letters
 1. **備料。** 提供收信人、署名、正文與最多六張照片。參考[設計說明](references/design.md)製作 2:3 直式撕紙明信片。
 2. **製作。** 在[空白範本](https://github.com/erduo1998-cell/xmas-letters/releases/latest/download/xmas-letters-blank.html)填入自己的資料後匯出，也可由智能體填寫 JSON。介面支援簡中、繁中、英、日、韓五種語言，正文由寄信人撰寫。
 3. **驗收。** 輕點翻頁，聽音樂盒，跟隨星星登頂。拖曳環繞聖誕樹，開啟禮盒查看照片或短片。配色、運鏡與聲音已內建。
-4. **交付。** 確認後由智能體上傳至已授權的 HTTPS 服務並檢查讀者連結。活頁可代管，寄信人無須自備伺服器。用手機行動網路在微信開啟，再轉傳至另一個對話複查。匿名連結有期限，長期使用須認領或採用自己的代管。收到連結的人都能閱讀。[微信交付說明](references/wechat-delivery.md)
+4. **交付長期連結。** 選擇「分享長期連結」並下載 `index.html`，登入[寄信人自己的 here.now 免費帳號](https://here.now/dashboard)後上傳。免費帳號含 10 GB 總儲存空間，名下站點可設為無到期時間。複製作品網址，用行動網路在微信開啟並轉傳確認。收到連結的人可看到信和照片。 [微信交付說明](references/wechat-delivery.md)
 
 ## 自行製作
 

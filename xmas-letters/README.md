@@ -33,7 +33,7 @@ npx skills add erduo1998-cell/agent-scenes --skill xmas-letters
 1. **准备信和照片。** 给出收信人、署名、正文和至多六张照片。要延续样片的纸感，先按[明信片设计说明](references/design.md)做好 2:3 竖版拼贴。
 2. **生成贺信。** 打开[空白母版](https://github.com/erduo1998-cell/xmas-letters/releases/latest/download/xmas-letters-blank.html)，填写自己的资料并导出，或让智能体填写配置。可选简中、繁中、英文、日文和韩文。信的正文由寄信人用所选语言填写。
 3. **打开验收。** 轻点翻页，听八音盒，跟星登顶。拖动绕树、点礼盒查看照片和短片。配色、镜头和声音默认沿用母版。
-4. **交付链接。** 认可后，智能体把成品放到获准使用的 HTTPS 托管，回验后交付网址。寄信人可以使用活页，无需自备服务器。用手机流量在微信打开，再转发到另一段聊天复查。匿名链接有期限，长期赠送需认领或用自己的托管。拿到链接的人能看信和照片。[微信交付细节](references/wechat-delivery.md)
+4. **交付微信链接。** 选择「发一个长期链接」，下载发布文件 `index.html`，用寄信人自己的 [here.now 免费账号](https://here.now/dashboard) 登录并上传。免费账号含 10 GB 总存储，名下站点可设为无到期时间。复制作品网址，用手机流量在微信打开并转发复查。收到链接的人可以查看信和照片。 [微信交付说明](references/wechat-delivery.md)
 
 ## 自己动手制作
 

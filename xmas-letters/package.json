@@ -1,6 +1,6 @@
 {
   "name": "xmas-letters",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "scripts": {"build": "python3 scripts/build.py"},
   "devDependencies": {"esbuild": "0.25.12"}

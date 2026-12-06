@@ -85,9 +85,9 @@ function collect(){
  draft.recipient=$('recipient').value.trim();draft.sender=$('sender').value.trim();draft.body=$('body-text').value.trim();
  if(!draft.recipient||!draft.sender||!draft.body){tab(false);$('result').textContent=tr('required');return false}
  return true}
-function exportLetter(){if(uploading||!collect())return;
+function exportLetter(forHosting = false){if(uploading||!collect())return;
  try{const copy=clone(draft);copy.id=newId();const doc=new DOMParser().parseFromString(pristine,'text/html');writeCard(doc,copy);
- const url=URL.createObjectURL(new Blob(['<!doctype html>\n',doc.documentElement.outerHTML],{type:'text/html;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=text(copy.locale,'title',copy.recipient).replace(/[\\/:*?"<>|]/g,'_')+'.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);$('result').textContent=tr('exported')}catch(e){$('result').textContent=tr('exportError')}
+ const url=URL.createObjectURL(new Blob(['<!doctype html>\n',doc.documentElement.outerHTML],{type:'text/html;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=forHosting ? 'index.html' : text(copy.locale,'title',copy.recipient).replace(/[\\/:*?"<>|]/g,'_')+'.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);$('result').textContent=text(copy.locale,forHosting ? 'publishReady' : 'exported')}catch(e){$('result').textContent=tr('exportError')}
 }
 async function save(e){e.preventDefault();if(uploading||working||!collect())return;working=true;const updated=clone(draft);
  if(showcase){previewingOwnLetter=true;notice(tr('previewOnly'))}
@@ -95,10 +95,10 @@ async function save(e){e.preventDefault();if(uploading||working||!collect())retu
  card=updated;cover();paint();attachWorld();working=false}
 function readFile(f){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.readAsDataURL(f)})}
 async function upload(){const files=Array.from($('upload').files||[]),target=draft.gifts[slot];if(!files.length)return;
- uploading=true;for(const id of ['export','save','slot','upload','edit'])$(id).disabled=true;$('editor').querySelector('.close').disabled=true;$('result').textContent=tr('adding');
+ uploading=true;for(const id of ['export','hosting-export','save','slot','upload','edit'])$(id).disabled=true;$('editor').querySelector('.close').disabled=true;$('result').textContent=tr('adding');
  try{const additions=[];for(const file of files){if(!file.type.startsWith('image/')||!allowed.has(file.type))throw Error(tr('fileTypes'));const data=await readFile(file);additions.push({name:file.name,type:file.type,data,presentation:'poster'})}
  target.media=[...target.media.filter(m=>!m.type.startsWith('image/')),...additions];listAttached();$('result').textContent=tr('added',additions.length)}catch(e){$('result').textContent=e.message||tr('readError')}
- finally{uploading=false;for(const id of ['export','save','slot','upload','edit'])$(id).disabled=false;$('editor').querySelector('.close').disabled=false;$('upload').value=''}
+ finally{uploading=false;for(const id of ['export','hosting-export','save','slot','upload','edit'])$(id).disabled=false;$('editor').querySelector('.close').disabled=false;$('upload').value=''}
 }
 $('editor').addEventListener('cancel',e=>{if(uploading)e.preventDefault()});
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
@@ -113,7 +113,7 @@ $('stage').addEventListener('keydown',e=>{if(['Enter',' '].includes(e.key)){e.pr
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 $('gift').addEventListener('click',e=>{if(e.target===$('gift')){const b=$('gift').getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)$('gift').close()}});
 $('text-tab').onclick=()=>tab(false);$('media-tab').onclick=()=>tab(true);
-$('slot').onchange=()=>{slot=+$('slot').value;slotView()};$('upload').onchange=upload;$('form').noValidate=true;$('form').onsubmit=save;$('export').onclick=exportLetter;
+$('slot').onchange=()=>{slot=+$('slot').value;slotView()};$('upload').onchange=upload;$('form').noValidate=true;$('form').onsubmit=save;$('export').onclick=()=>exportLetter();$('hosting-export').onclick=()=>exportLetter(true);
 document.addEventListener('keydown',e=>{if(document.body.dataset.view!=='tree'||document.querySelector('dialog[open]'))return;const motion={ArrowLeft:[-.15,0],ArrowRight:[.15,0],ArrowUp:[0,.10],ArrowDown:[0,-.10]}[e.key];if(motion){e.preventDefault();world?.turn(...motion)}});
 document.documentElement.classList.add('interactive');
 $('paper-edition').remove();

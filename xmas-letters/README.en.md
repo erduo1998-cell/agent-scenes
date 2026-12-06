@@ -33,7 +33,7 @@ You can also import the skill ZIP into a compatible agent. An agent with file an
 1. **Prepare.** Supply the recipient, signature, letter and up to six photos. Follow the [postcard design notes](references/design.md) for the sample’s 2:3 torn-paper portraits.
 2. **Make.** Open the [blank template](https://github.com/erduo1998-cell/xmas-letters/releases/latest/download/xmas-letters-blank.html), fill in your own details and export. Your agent can also fill in a JSON file. Select Simplified Chinese, Traditional Chinese, English, Japanese or Korean and write the letter in the recipient’s language.
 3. **Review.** Tap to turn the pages, listen to the music box, follow the star, orbit the tree and open the parcels. The palette, camera and sound are built in.
-4. **Deliver.** After approval, the agent uploads the HTML to an authorized HTTPS host and checks the reader link. LivePage can host it without a personal server. Open it over mobile data in WeChat and forward it to another chat to check again. Guest links expire. Claim the page or use a permanent host for a lasting gift. Anyone with the link can see the contents. [WeChat delivery guide](references/wechat-delivery.md)
+4. **Share a lasting link.** Choose “Share a lasting link” and download `index.html`. Sign in to [your own free here.now account](https://here.now/dashboard) and upload it as a site with no expiry. The free account includes 10 GB total storage. Open the public site URL in WeChat on mobile data and forward it to test. Anyone with the link can see the letter and photos. [WeChat delivery guide](references/wechat-delivery.md)
 
 ## Make a letter from the command line
 

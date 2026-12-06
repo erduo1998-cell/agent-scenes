@@ -38,3 +38,7 @@ html:not(.interactive) :is(#stage,#utility,#menu,dialog,#notice),.interactive #p
 .crown-wash,.crown-specks{position:absolute;inset:0}
 .crown-wash{background:radial-gradient(ellipse at center,#fff 0%,rgba(255,255,255,.99) 4%,rgba(255,255,255,.88) 12%,rgba(255,255,255,.53) 26%,rgba(255,255,255,.17) 46%,rgba(255,255,255,0) 70%)}
 .crown-specks b{position:absolute;width:clamp(2px,.35vmin,4px);aspect-ratio:1;border-radius:50%;background:white;box-shadow:0 0 4px 1px rgba(255,255,255,.55)}
+.hosting { margin-top: .9rem; border-top: 1px solid var(--rule); padding-top: .65rem; }
+.hosting summary { cursor: pointer; font-weight: 600; }
+.hosting p { font-size: .9rem; margin: .5rem 0; }
+.hosting a { color: var(--pine); display: inline-block; margin: .3rem .4rem; }
